@@ -1,0 +1,5 @@
+﻿==== Robocopy 2025-10-27 03:51:17 ====
+D:\front\nginx-1.28.0\buildBackup\DomainBase -> D:\front\nginx-1.28.0\__html_new
+
+
+[2025-10-27 03:51:17] Deploy 'DomainBase' from 'D:\front\nginx-1.28.0\buildBackup\DomainBase' to 'D:\front\nginx-1.28.0\html' OK
